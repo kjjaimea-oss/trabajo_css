@@ -1,0 +1,20 @@
+body{
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+#titulo{
+    color: darkblue;
+    text-align: center;
+}
+
+.texto {
+    font-size: 18px;
+    color: #333333;
+}
+
+img {
+    margin: 20 px;
+    padding: 10px;
+    border: 2px solid black;
+}
